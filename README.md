@@ -36,6 +36,20 @@ Does first-quarter rushing frequency or efficiency have a statistically signific
 - Rushing success rate exhibited the strongest correlation among the rushing metrics examined (r = 0.0688), although the relationship remained weak.
 - After accounting for control variables, the original regression models did not identify statistically significant relationships between early rushing frequency or efficiency and subsequent passing efficiency.
 
+## Key Visualizations
+
+### Correlation Analysis
+
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
+
+### Rushing Frequency vs. Rushing Efficiency
+
+![Rushing Frequency and Efficiency](visualizations/rushing_frequency_efficiency.png)
+
+### Regression Analysis
+
+![Regression Coefficients](visualizations/regression_coefficients.png)
+
 ## Conclusion
 
 The results provide limited statistical evidence supporting the philosophy of establishing the run specifically to improve subsequent passing efficiency.
